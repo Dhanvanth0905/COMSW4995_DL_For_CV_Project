@@ -1,0 +1,37 @@
+# Secrets — never commit or submit
+.env
+
+# Large data files
+data/meld_raw/
+data/meld_processed/
+*.mp4
+*.wav
+*.mp3
+*.tar.gz
+
+# Large model files (QLoRA adapter is downloaded separately, see README)
+models/qlora_adapter/
+qlora_adapter_final/
+wav2vec2_checkpoints/
+pretrained_models/
+
+# Runtime outputs written by the demo app (folders are kept via .gitkeep)
+audio/*
+!audio/.gitkeep
+frames/*
+!frames/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
